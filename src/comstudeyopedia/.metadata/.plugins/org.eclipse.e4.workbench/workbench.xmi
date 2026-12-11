@@ -437,7 +437,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_yfuMgPOCEfGdEInRx9i9bQ" elementId="org.eclipse.ui.workbench.file">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_4uSAgPOCEfG-cYuJDEXvBw" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.svg" tooltip="Print" command="_yJoA5fOCEfGdEInRx9i9bQ"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_pAXxgPUUEfGQa-vT6sjR3A" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.svg" tooltip="Print" command="_yJoA5fOCEfGdEInRx9i9bQ"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_yfuzkPOCEfGdEInRx9i9bQ" elementId="group.edit" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -445,8 +445,8 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_yfuzkvOCEfGdEInRx9i9bQ" elementId="org.eclipse.ui.workbench.edit">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_4uTOoPOCEfG-cYuJDEXvBw" elementId="undo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/undo_edit.svg" tooltip="Undo" enabled="false" command="_yJihOfOCEfGdEInRx9i9bQ"/>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_4uT1sPOCEfG-cYuJDEXvBw" elementId="redo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/redo_edit.svg" tooltip="Redo" enabled="false" command="_yJk9dvOCEfGdEInRx9i9bQ"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_pAY_oPUUEfGQa-vT6sjR3A" elementId="undo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/undo_edit.svg" tooltip="Undo" enabled="false" command="_yJihOfOCEfGdEInRx9i9bQ"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_pAZmsPUUEfGQa-vT6sjR3A" elementId="redo" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/redo_edit.svg" tooltip="Redo" enabled="false" command="_yJk9dvOCEfGdEInRx9i9bQ"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_yfuzk_OCEfGdEInRx9i9bQ" elementId="additions" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -473,7 +473,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_yfvaoPOCEfGdEInRx9i9bQ" elementId="org.eclipse.ui.workbench.navigate">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_4uVD0POCEfG-cYuJDEXvBw" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.svg" tooltip="Pin Editor" enabled="false" type="Check" command="_yJnZ2fOCEfGdEInRx9i9bQ"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_pAaNwPUUEfGQa-vT6sjR3A" elementId="org.eclipse.ui.window.pinEditor" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.svg" tooltip="Pin Editor" enabled="false" type="Check" command="_yJnZ2fOCEfGdEInRx9i9bQ"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_yfvaofOCEfGdEInRx9i9bQ" elementId="group.editor" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -3091,7 +3091,7 @@
   <addons xmi:id="_yI62J_OCEfGdEInRx9i9bQ" elementId="MinMax Addon" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.minmax.MinMaxAddon"/>
   <addons xmi:id="_yI62KPOCEfGdEInRx9i9bQ" elementId="org.eclipse.ui.workbench.addon.0" contributorURI="platform:/plugin/org.eclipse.platform" contributionURI="bundleclass://org.eclipse.e4.ui.workbench/org.eclipse.e4.ui.internal.workbench.addons.HandlerProcessingAddon"/>
   <addons xmi:id="_yJHqYPOCEfGdEInRx9i9bQ" elementId="SplitterAddon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.splitteraddon.SplitterAddon"/>
-  <addons xmi:id="_4ir0gPOCEfG-cYuJDEXvBw" elementId="org.eclipse.ui.ide.addon.0" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
+  <addons xmi:id="_IYS0IKimEeS11vbz3f9ezw" elementId="org.eclipse.ui.ide.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
   <addons xmi:id="_dz0JgGOlEeSMMaPQU2nlzw" elementId="org.eclipse.ui.ide.application.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.ide.application/org.eclipse.ui.internal.ide.application.addons.ModelCleanupAddon"/>
   <categories xmi:id="_yJbMYPOCEfGdEInRx9i9bQ" elementId="org.eclipse.ui.category.edit" name="Edit"/>
   <categories xmi:id="_yJbMYfOCEfGdEInRx9i9bQ" elementId="org.eclipse.mylyn.wikitext.ui.editor.category" name="WikiText Markup Editing Commands" description="commands for editing lightweight markup"/>
