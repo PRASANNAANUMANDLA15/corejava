@@ -13,6 +13,11 @@ public class vehicle {
 		this.price=price;
 	}
 		
+	void display() {
+		System.out.println("brand of the:"+brand);
+        System.out.println("ram of the:"+model);
+        System.out.println("price of the:"+price);
+	}
 		
 		vehicle(){
 		System.out.println("no org constructor called from vehicle!!");
@@ -38,7 +43,7 @@ public class vehicle {
 		System.out.println("main method started from scooty");
 		
 		Scooty s1= new Scooty();
-		s1.ScootyInfo();
+		s1.display();
 		
 		System.out.println("main method ended from scooty");
 	}
