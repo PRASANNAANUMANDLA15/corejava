@@ -14,7 +14,7 @@ public class TestArithematicOpDemo1 {
         System.out.println("multiplicattion of two numbers:"+(a*b));
         System.out.println("division of two numbers:"+(a/b));
         
-        System.out.println("division of two numbers:"+(a%b));
+        System.out.println("module of two numbers:"+(a%b));
         
 	}
 
