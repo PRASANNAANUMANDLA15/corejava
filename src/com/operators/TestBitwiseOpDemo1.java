@@ -41,8 +41,8 @@ public class TestBitwiseOpDemo1 {
 		
 		System.out.println(130^30);//156
 		System.out.println(60^30);//34
-		System.out.println(150^50);//
-		System.out.println(50^20);
+		System.out.println(150^50);//164
+		System.out.println(50^20);//34
 		
 		
 
